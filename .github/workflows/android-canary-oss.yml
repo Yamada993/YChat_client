@@ -33,11 +33,8 @@ jobs:
 
       - name: Resolve Android build number
         id: android_build_number
-        env:
-          NODUS_CI_TOKEN: ${{ secrets.NODUS_CI_TOKEN }}
-          NODUS_APP: fluxer
-          PREALLOCATED_BUILD_NUMBER: ${{ inputs.android_build_number }}
-        run: bash .github/scripts/resolve_nodus_android_build_number.sh
+        run: |
+          echo "build_number=${GITHUB_RUN_NUMBER}" >> "$GITHUB_OUTPUT"
 
       - name: Sync submodules
         run: git submodule update --init --recursive
