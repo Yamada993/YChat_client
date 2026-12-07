@@ -117,6 +117,8 @@ jobs:
         run: flutter build apk --release --flavor canaryUnifiedpush --build-number ${{ steps.android_build_number.outputs.build_number }} --dart-define-from-file=tool/dart_defines/canary.json --dart-define=PUSH_PROVIDER=unifiedpush --dart-define=BUILD_TIMESTAMP="$(date -u +%Y-%m-%dT%H:%M:%SZ)" --dart-define=CANARY_NUMBER=${{ steps.android_build_number.outputs.build_number }}
 
       - name: Derive canary OSS per-ABI APKs
+        env:
+          ALLOW_DEBUG_SIGNING: "1"
         run: bash .github/scripts/split_apk_per_abi.sh build/app/outputs/flutter-apk/app-canaryunifiedpush-release.apk
 
       - name: Rename canary OSS APK artifacts
