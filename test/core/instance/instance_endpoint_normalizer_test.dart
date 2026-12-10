@@ -46,28 +46,28 @@ void main() {
     test('uses api well-known for self-hosted endpoints', () {
       expect(
         normalizer.buildWellKnownUrl('https://chat.example.com/api'),
-        'https://chat.example.com/api/.well-known/fluxer',
+        'https://chat.example.com/api/.well-known/ychat',
       );
     });
 
     test('uses api well-known for self-hosted api client endpoints', () {
       expect(
         normalizer.buildWellKnownUrl('https://chat.example.com/v1'),
-        'https://chat.example.com/api/.well-known/fluxer',
+        'https://chat.example.com/api/.well-known/ychat',
       );
     });
 
     test('uses api well-known for official marketing api path', () {
       expect(
         normalizer.buildWellKnownUrl('https://fluxer.com/api'),
-        'https://fluxer.com/api/.well-known/fluxer',
+        'https://fluxer.com/api/.well-known/ychat',
       );
     });
 
     test('uses api well-known for official web app host', () {
       expect(
         normalizer.buildWellKnownUrl('https://web.fluxer.app/api'),
-        'https://web.fluxer.app/api/.well-known/fluxer',
+        'https://web.fluxer.app/api/.well-known/ychat',
       );
     });
   });

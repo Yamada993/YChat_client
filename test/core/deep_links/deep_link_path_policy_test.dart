@@ -301,6 +301,6 @@ const List<String> _ignoredDeepLinkPaths = [
   '/bookmarks',
   '/mentions',
   '/settings/guild/123',
-  '/.well-known/fluxer',
+  '/.well-known/ychat',
   '/_health',
 ];

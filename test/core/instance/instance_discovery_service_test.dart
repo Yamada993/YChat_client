@@ -95,7 +95,7 @@ void main() {
     Dio buildDio({
       required Map<String, dynamic> responseJson,
       int statusCode = 200,
-      String expectedPath = '/api/.well-known/fluxer',
+      String expectedPath = '/api/.well-known/ychat',
     }) {
       return Dio()
         ..httpClientAdapter = _DiscoveryAdapter(
@@ -448,7 +448,7 @@ class _DiscoveryAdapter implements HttpClientAdapter {
   const _DiscoveryAdapter({
     required this.responseJson,
     required this.statusCode,
-    this.expectedPath = '/api/.well-known/fluxer',
+    this.expectedPath = '/api/.well-known/ychat',
   });
 
   final Map<String, dynamic> responseJson;

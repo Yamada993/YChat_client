@@ -372,7 +372,7 @@ class _ConnectionAddBodyState extends ConsumerState<_ConnectionAddBody> {
 
   String get _dnsUrl => _verification == null
       ? ''
-      : 'https://${_verification!.id}/.well-known/fluxer-verification';
+      : 'https://${_verification!.id}/.well-known/ychat-verification';
 
   Widget _buildVerify() {
     final l10n = FluxerLocalizations.of(context);

@@ -83,7 +83,7 @@ class WellKnown extends _$WellKnown {
 
   Future<WellKnownFluxerResponse> _fetch(Dio dio) async {
     final Response<Map<String, dynamic>> result = await dio
-        .get<Map<String, dynamic>>('/.well-known/fluxer');
+        .get<Map<String, dynamic>>('/.well-known/ychat');
     final Map<String, dynamic>? data = result.data;
     if (data == null) {
       throw const InstanceDiscoveryException(

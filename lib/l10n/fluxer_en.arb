@@ -6176,7 +6176,7 @@
     "placeholders": {
       "dnsUrl": {
         "type": "String",
-        "example": "https://example.com/.well-known/fluxer-verification"
+        "example": "https://example.com/.well-known/ychat-verification"
       }
     }
   },

@@ -103,7 +103,7 @@ void main() {
     final Dio dio = container.read(fluxerDioProvider)
       ..httpClientAdapter = adapter;
     await dio.get<dynamic>('/users/@me');
-    await dio.get<dynamic>('/.well-known/fluxer');
+    await dio.get<dynamic>('/.well-known/ychat');
 
     expect(adapter.requests, hasLength(2));
     for (final RequestOptions request in adapter.requests) {
