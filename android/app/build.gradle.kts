@@ -123,7 +123,7 @@ abstract class CopyBundledRootCertificatesTask : DefaultTask() {
 val bundledRootCertificates = file("../../assets/certificates/root_certificates.pem")
 
 android {
-    namespace = "com.fluxer"
+    namespace = "com.ychat"
     compileSdk = 37
     ndkVersion = flutter.ndkVersion
     flavorDimensions += listOf("environment", "push")
@@ -144,16 +144,16 @@ android {
     }
 
     defaultConfig {
-        applicationId = "com.fluxer"
+        applicationId = "com.ychat"
         minSdk = flutter.minSdkVersion
         targetSdk = flutter.targetSdkVersion
         versionCode = flutter.versionCode
         versionName = flutter.versionName
         multiDexEnabled = true
-        manifestPlaceholders["appLabel"] = "Fluxer"
+        manifestPlaceholders["appLabel"] = "YChat"
         manifestPlaceholders["buildEnvironment"] = "stable"
         manifestPlaceholders["pushProvider"] = "fcm"
-        manifestPlaceholders["appIconAliasPrefix"] = "com.fluxer.MainActivity"
+        manifestPlaceholders["appIconAliasPrefix"] = "com.ychat.MainActivity"
         manifestPlaceholders["measureApiKey"] = ""
         manifestPlaceholders["measureApiUrl"] = measureApiUrl
     }
@@ -163,9 +163,9 @@ android {
             dimension = "environment"
             applicationIdSuffix = ".canary"
             versionNameSuffix = "-canary"
-            manifestPlaceholders["appLabel"] = "Fluxer Canary"
+            manifestPlaceholders["appLabel"] = "YChat Canary"
             manifestPlaceholders["buildEnvironment"] = "canary"
-            manifestPlaceholders["appIconAliasPrefix"] = "com.fluxer.canary.MainActivity"
+            manifestPlaceholders["appIconAliasPrefix"] = "com.ychat.canary.MainActivity"
             manifestPlaceholders["measureApiKey"] =
                 readMeasureAndroidApiKey(
                     environment = "canary",
@@ -175,7 +175,7 @@ android {
         }
         create("stable") {
             dimension = "environment"
-            manifestPlaceholders["appLabel"] = "Fluxer"
+            manifestPlaceholders["appLabel"] = "YChat"
             manifestPlaceholders["buildEnvironment"] = "stable"
             manifestPlaceholders["measureApiKey"] =
                 readMeasureAndroidApiKey(
@@ -186,7 +186,7 @@ android {
         }
         create("beta") {
             dimension = "environment"
-            manifestPlaceholders["appLabel"] = "Fluxer Beta"
+            manifestPlaceholders["appLabel"] = "YChat Beta"
             manifestPlaceholders["buildEnvironment"] = "beta"
             manifestPlaceholders["measureApiKey"] =
                 readMeasureAndroidApiKey(

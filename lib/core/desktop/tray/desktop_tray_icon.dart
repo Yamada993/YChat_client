@@ -24,7 +24,7 @@ String _trayAssetDirectory() => 'assets/images/tray/${_trayChannel()}';
 String desktopTrayIconAsset() {
   final String directory = _trayAssetDirectory();
   if (Platform.isMacOS) {
-    return '$directory/FluxerTrayTemplate.png';
+    return '$directory/YChatTrayTemplate.png';
   }
   if (Platform.isWindows) {
     return '$directory/icon.ico';
