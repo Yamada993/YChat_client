@@ -63,7 +63,7 @@
     <!-- Without a category, Xiaomi Game Turbo treats the app as a game and caps it at 60 Hz (flutter/flutter#192600). -->
     <application
         android:supportsRtl="true"
-        android:name=".YChatApplication"
+        android:name=".FluxerApplication"
         android:allowBackup="false"
         android:label="${appLabel}"
         android:icon="@mipmap/ic_launcher"
