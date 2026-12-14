@@ -123,7 +123,7 @@ abstract class CopyBundledRootCertificatesTask : DefaultTask() {
 val bundledRootCertificates = file("../../assets/certificates/root_certificates.pem")
 
 android {
-    namespace = "com.ychat"
+    namespace = "com.fluxer"
     compileSdk = 37
     ndkVersion = flutter.ndkVersion
     flavorDimensions += listOf("environment", "push")
@@ -144,7 +144,7 @@ android {
     }
 
     defaultConfig {
-        applicationId = "com.ychat"
+        applicationId = "com.yamada.ychat"
         minSdk = flutter.minSdkVersion
         targetSdk = flutter.targetSdkVersion
         versionCode = flutter.versionCode
@@ -153,7 +153,7 @@ android {
         manifestPlaceholders["appLabel"] = "YChat"
         manifestPlaceholders["buildEnvironment"] = "stable"
         manifestPlaceholders["pushProvider"] = "fcm"
-        manifestPlaceholders["appIconAliasPrefix"] = "com.ychat.MainActivity"
+        manifestPlaceholders["appIconAliasPrefix"] = "com.yamada.ychat.MainActivity"
         manifestPlaceholders["measureApiKey"] = ""
         manifestPlaceholders["measureApiUrl"] = measureApiUrl
     }
@@ -165,7 +165,7 @@ android {
             versionNameSuffix = "-canary"
             manifestPlaceholders["appLabel"] = "YChat Canary"
             manifestPlaceholders["buildEnvironment"] = "canary"
-            manifestPlaceholders["appIconAliasPrefix"] = "com.ychat.canary.MainActivity"
+            manifestPlaceholders["appIconAliasPrefix"] = "com.yamada.ychat.canary.MainActivity"
             manifestPlaceholders["measureApiKey"] =
                 readMeasureAndroidApiKey(
                     environment = "canary",
